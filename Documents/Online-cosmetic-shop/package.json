@@ -1,0 +1,19 @@
+{
+  "name": "porto-cosmetics",
+  "version": "1.0.0",
+  "description": "Online cosmetic shop",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace=client\" \"python server/app.py\"",
+    "install-all": "npm install && npm install --workspace=client && npm install --workspace=server"
+  },
+  "dependencies": {
+    "tailwindcss": "^3.4.0"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
